@@ -1,0 +1,24 @@
+tests/ut/test_ascend_config.py
+  s_5b43771c1cf541::t_c362cae6e90cc2 1415-1424
+  s_5b43771c1cf541::t_aaec68e4cd98a5 1425
+vllm_ascend/ascend_config.py
+  s_5b43771c1cf541::t_c362cae6e90cc2 1004,1010-1018,1020
+vllm_ascend/device/hardware_profile.py
+  s_5b43771c1cf541::t_c362cae6e90cc2 72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "474005ff26c07913e77363bd12a7c9c7f519a91a",
+  "prompts": {},
+  "sessions": {
+    "s_5b43771c1cf541": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a222af-879a-7551-80ea-51ad7ee9bc04",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

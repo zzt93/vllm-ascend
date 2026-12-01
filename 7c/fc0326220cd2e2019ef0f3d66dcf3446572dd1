@@ -1,0 +1,25 @@
+Dockerfile.work2-megamoe
+  s_5b43771c1cf541::t_e4f43dd5067fdf 1-27
+docs/source/user_guide/configuration/additional_config.md
+  s_5b43771c1cf541::t_3fc97c2f9d2a6e 80
+vllm_ascend/ascend_config.py
+  s_5b43771c1cf541::t_04b23c2f6e79db 1004-1015,1022-1023
+vllm_ascend/device/hardware_profile.py
+  s_5b43771c1cf541::t_6280be339798cf 72-76,335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cfc0326220cd2e2019ef0f3d66dcf3446572dd1",
+  "prompts": {},
+  "sessions": {
+    "s_5b43771c1cf541": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a222af-879a-7551-80ea-51ad7ee9bc04",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

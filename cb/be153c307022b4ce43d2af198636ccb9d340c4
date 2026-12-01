@@ -1,0 +1,33 @@
+CMakeLists.txt
+  s_446f7758cf4cc3::t_e4c7bd79db375d 64-73,77-80,118-122
+csrc/kernels/hc_post_pre_norm/activation.h
+  s_446f7758cf4cc3::t_da2e56682a07cc 1-136
+csrc/kernels/hc_post_pre_norm/binding.cpp
+  s_446f7758cf4cc3::t_c5bdd7de5035c4 1-84
+csrc/kernels/hc_post_pre_norm/kernel.cpp
+  s_446f7758cf4cc3::t_80c0e6e3d191f1 1-107
+csrc/kernels/hc_post_pre_norm/tiling.cmake
+  s_446f7758cf4cc3::t_90196bfb60be7f 1-11
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_hc_post_pre_norm.py
+  s_446f7758cf4cc3::t_c4c1b110e29411 1-166
+tests/ut/models/test_deepseek_v41_hyper_connection.py
+  s_446f7758cf4cc3::t_7cfca5d2c58f9e 23,67-78,80-87,103-104,109-116,121-140
+vllm_ascend/models/deepseek_v41/model.py
+  s_446f7758cf4cc3::t_f37d1f2d030aab 1040-1047,1130-1162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cbbe153c307022b4ce43d2af198636ccb9d340c4",
+  "prompts": {},
+  "sessions": {
+    "s_446f7758cf4cc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23167-4ea2-71b2-9109-dcdee4a737cd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

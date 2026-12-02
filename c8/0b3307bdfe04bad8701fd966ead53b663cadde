@@ -1,0 +1,25 @@
+csrc/kernels/hc_post_pre_norm/activation.h
+  s_446f7758cf4cc3::t_13cd7480dd3c4a 51-52,63,103-114
+csrc/kernels/hc_post_pre_norm/binding.cpp
+  s_446f7758cf4cc3::t_e7f651c0e9ab8c 9,62-65
+csrc/kernels/hc_post_pre_norm/kernel.cpp
+  s_446f7758cf4cc3::t_0adb13bc9c7677 5,77-165,175-179,184,190
+csrc/moe/hc_pre/op_kernel/hc_pre_cube_compute.h
+  s_446f7758cf4cc3::t_91d0758a13c27a 62,362,401-403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c80b3307bdfe04bad8701fd966ead53b663cadde",
+  "prompts": {},
+  "sessions": {
+    "s_446f7758cf4cc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23167-4ea2-71b2-9109-dcdee4a737cd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_hc_post_pre_norm.py
+  s_587c51c48ce68d::t_0191b251890b8d 13,162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "adb5967f8e429e8d594b5943fe33ad827873a929",
+  "prompts": {},
+  "sessions": {
+    "s_587c51c48ce68d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235c4-346a-7e11-bb7d-45f723264ef2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

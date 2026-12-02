@@ -1,0 +1,27 @@
+vllm_ascend/models/deepseek_v41/model.py
+  s_446f7758cf4cc3::t_b8bc4286f2d46f 1133
+tests/ut/models/test_deepseek_v41_hyper_connection.py
+  s_446f7758cf4cc3::t_b8bc4286f2d46f 74-75
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_hc_post_pre_norm.py
+  s_446f7758cf4cc3::t_b8bc4286f2d46f 94
+release_notes/fragments/24163.yaml
+  s_446f7758cf4cc3::t_b8bc4286f2d46f 4
+csrc/kernels/hc_post_pre_norm/kernel.cpp
+  s_446f7758cf4cc3::t_b8bc4286f2d46f 58,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f75bebbe9afc1038a7d0c5e2f9cba0d817e7858f",
+  "prompts": {},
+  "sessions": {
+    "s_446f7758cf4cc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23167-4ea2-71b2-9109-dcdee4a737cd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

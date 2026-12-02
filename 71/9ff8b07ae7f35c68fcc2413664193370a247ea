@@ -1,0 +1,19 @@
+csrc/kernels/hc_post_pre_norm/activation.h
+  s_446f7758cf4cc3::t_68b5905b4b6237 96-100,103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "719ff8b07ae7f35c68fcc2413664193370a247ea",
+  "prompts": {},
+  "sessions": {
+    "s_446f7758cf4cc3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23167-4ea2-71b2-9109-dcdee4a737cd",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

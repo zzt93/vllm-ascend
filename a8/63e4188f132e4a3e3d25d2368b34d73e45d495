@@ -1,0 +1,23 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_compressor_triton.py
+  s_5d420393d38e2a::t_034c50f4e13fd7 391-426
+vllm_ascend/ops/triton/docs/compressor.md
+  s_5d420393d38e2a::t_7cdb33cf2091e9 21-23
+vllm_ascend/ops/triton/compressor/compressor_triton.py
+  s_5d420393d38e2a::t_9a717bf0689ca2 21,220-261,324-349,355,472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a863e4188f132e4a3e3d25d2368b34d73e45d495",
+  "prompts": {},
+  "sessions": {
+    "s_5d420393d38e2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2369a-5c5e-7063-bf6b-6f43153ccae3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

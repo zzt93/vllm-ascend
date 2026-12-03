@@ -1,0 +1,29 @@
+vllm_ascend/ops/triton/docs/compressor.md
+  s_5d420393d38e2a::t_30500d86c7d667 20-22,31-32
+vllm_ascend/ops/triton/compressor/compressor_triton.py
+  s_5d420393d38e2a::t_cead22ccee9ebf 228-230,257,285,288-289,396-401,403,406,408,410,880,882-883,911
+  s_5d420393d38e2a::t_7828dc012cabd1 219-227,266-284,286-287,290,300-301,402,404-405,407,409,879,881,884-885
+  s_5d420393d38e2a::t_0c3beee67095fa 258,873,912
+  s_5d420393d38e2a::t_6a58b9b9391815 20
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_compressor_triton.py
+  s_5d420393d38e2a::t_d6f5ddecfba48f 341,343,354,361-363
+  s_5d420393d38e2a::t_30500d86c7d667 355-356,390
+  s_5d420393d38e2a::t_c33fe002fa6808 339-340,342,344-353,357-360,364-366,376-389
+  s_5d420393d38e2a::t_cead22ccee9ebf 367-375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc5974e55a0244321e6f52fee402cc0cd22a321f",
+  "prompts": {},
+  "sessions": {
+    "s_5d420393d38e2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2369a-5c5e-7063-bf6b-6f43153ccae3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

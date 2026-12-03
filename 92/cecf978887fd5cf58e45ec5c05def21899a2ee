@@ -1,0 +1,34 @@
+vllm_ascend/models/deepseek_v41/compressor.py
+  s_5d420393d38e2a::t_dd5e0de32fd95f 112-113,115-117
+  s_5d420393d38e2a::t_3b5d9da8fa33b2 90,92-94
+vllm_ascend/ops/triton/docs/compressor.md
+  s_5d420393d38e2a::t_dd5e0de32fd95f 17-18
+vllm_ascend/ops/triton/compressor/compressor_triton.py
+  s_5d420393d38e2a::t_c4257257957bd3 756-767
+  s_5d420393d38e2a::t_dd5e0de32fd95f 244,250,351-357,362,775,803-806,839,852,857
+tests/ut/attention/test_dsa_v41_cp.py
+  s_5d420393d38e2a::t_975db16bcee9a6 1173-1174
+tests/ut/models/test_deepseek_v41_cache.py
+  s_5d420393d38e2a::t_dd5e0de32fd95f 1400,1421-1423,1768
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_compressor_triton.py
+  s_5d420393d38e2a::t_c4257257957bd3 6,295-312
+  s_5d420393d38e2a::t_2b45f2838cefdb 313-314
+vllm_ascend/ops/triton/docs/dsv41_cache.md
+  s_5d420393d38e2a::t_dd5e0de32fd95f 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "92cecf978887fd5cf58e45ec5c05def21899a2ee",
+  "prompts": {},
+  "sessions": {
+    "s_5d420393d38e2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2369a-5c5e-7063-bf6b-6f43153ccae3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

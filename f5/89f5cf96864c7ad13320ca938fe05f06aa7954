@@ -1,0 +1,19 @@
+.github/workflows/scripts/estimated_times.yaml
+  s_06fb619bc2bb96::t_6fd6fdab921443 42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f589f5cf96864c7ad13320ca938fe05f06aa7954",
+  "prompts": {},
+  "sessions": {
+    "s_06fb619bc2bb96": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23593-bf4e-7f10-8884-6617d7b8dbb8",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

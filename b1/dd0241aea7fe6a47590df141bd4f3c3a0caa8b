@@ -1,0 +1,21 @@
+tests/ut/attention/test_dsa_metadata_builders.py
+  s_f059210d7da9be::t_c096d694e27629 241
+tests/ut/worker/test_device_metadata.py
+  s_f059210d7da9be::t_c096d694e27629 16-17,408-409
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b1dd0241aea7fe6a47590df141bd4f3c3a0caa8b",
+  "prompts": {},
+  "sessions": {
+    "s_f059210d7da9be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23498-9f4c-7513-975e-9e71f0aad7af",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

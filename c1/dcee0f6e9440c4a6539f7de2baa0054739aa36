@@ -1,0 +1,14 @@
+tests/ut/worker/test_model_runner_v2.py
+  h_645bbb62f716a9 1645-1647,1719-1721
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c1dcee0f6e9440c4a6539f7de2baa0054739aa36",
+  "prompts": {},
+  "humans": {
+    "h_645bbb62f716a9": {
+      "author": "zzt <zengzetang.zzt@antgroup.com>"
+    }
+  }
+}

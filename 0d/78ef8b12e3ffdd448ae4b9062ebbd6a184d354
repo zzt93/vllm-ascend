@@ -1,0 +1,42 @@
+tests/ut/worker/test_device_metadata.py
+  s_33808952826653::t_75b98aa654ac2d 504-527
+vllm_ascend/worker/device_metadata.py
+  s_33808952826653::t_8bf1c0b3445f92 200,202,208-211
+vllm_ascend/attention/dsa_v1.py
+  s_33808952826653::t_8bf1c0b3445f92 5,788-800,806-808,1374-1378
+  s_33808952826653::t_3e08db0bb739e9 1756-1762,1778,1782-1813,1817,2059,2063-2067,2085-2087,2091-2094,2096-2099
+  s_33808952826653::t_0ab9dc7da6f803 801,803-804,1317-1318
+tests/ut/attention/test_dsa_metadata_builders.py
+  s_33808952826653::t_75b98aa654ac2d 43,191-194,196-217,219-232,234-237,246-254,260-263
+  s_33808952826653::t_0ab9dc7da6f803 233,238-245
+  s_33808952826653::t_932936f995e8d7 255-259
+  s_33808952826653::t_2cc0443289cb56 264
+tests/ut/attention/test_dsa_attn_kv_plan.py
+  s_33808952826653::t_0ab9dc7da6f803 17,64-86
+  s_33808952826653::t_864e23833c4a82 87-88
+vllm_ascend/attention/dsa_attn_kv_plan.py
+  s_33808952826653::t_8bf1c0b3445f92 41-59
+vllm_ascend/worker/v2/model_runner.py
+  s_33808952826653::t_8bf1c0b3445f92 78,649-650
+  s_33808952826653::t_da62ef910b698d 651
+tests/e2e/pull_request/one_card/aclgraph/test_dsa_metadata_graph.py
+  s_33808952826653::t_61ea6c5b41309c 1-59,63-67,69-77,79-85,88,91-122,124-130,137,140,142,146-156
+  s_33808952826653::t_54cd3246630c6e 68,78,86-87,89-90,131-136,139,141,143-145
+  s_33808952826653::t_1c3a2660448c33 123,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d78ef8b12e3ffdd448ae4b9062ebbd6a184d354",
+  "prompts": {},
+  "sessions": {
+    "s_33808952826653": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ae9d-b586-70e3-92f0-c3647b57195b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zzt <zengzetang.zzt@antgroup.com>"
+    }
+  }
+}

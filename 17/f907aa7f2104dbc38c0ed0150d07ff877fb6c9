@@ -1,0 +1,16 @@
+tests/ut/attention/test_dsa_attn_kv_plan.py
+  h_72bd12382fe91f 65,79-82
+vllm_ascend/attention/dsa_attn_kv_plan.py
+  h_72bd12382fe91f 46-49,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17f907aa7f2104dbc38c0ed0150d07ff877fb6c9",
+  "prompts": {},
+  "humans": {
+    "h_72bd12382fe91f": {
+      "author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

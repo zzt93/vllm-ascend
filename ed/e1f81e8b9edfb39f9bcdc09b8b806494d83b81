@@ -1,0 +1,21 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_mamba_state_index.py
+  s_01ac144d0b3145::t_2435eaac0fb817 122-185
+vllm_ascend/ops/triton/mla_cache_store.py
+  s_01ac144d0b3145::t_b12ea8fcb75ea0 30-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ede1f81e8b9edfb39f9bcdc09b8b806494d83b81",
+  "prompts": {},
+  "sessions": {
+    "s_01ac144d0b3145": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24fc4-ce1d-72d0-baaa-4bd68e830d3e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

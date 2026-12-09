@@ -1,0 +1,26 @@
+tests/ut/models/test_bailing_moe_v3_adapter.py
+  h_72bd12382fe91f 1-162
+tests/ut/worker/test_worker_inheritance.py
+  h_72bd12382fe91f 488,493,501,508
+vllm_ascend/models/__init__.py
+  h_72bd12382fe91f 1-4,7-58
+vllm_ascend/models/bailing_moe_v3.py
+  h_72bd12382fe91f 1-79
+vllm_ascend/ops/mla.py
+  h_72bd12382fe91f 38,203-208
+vllm_ascend/utils.py
+  h_72bd12382fe91f 1833-1840
+vllm_ascend/worker/worker.py
+  h_72bd12382fe91f 117,701-703
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45e4ff8efa43bee1e8bf7b48a03e5f5829c74751",
+  "prompts": {},
+  "humans": {
+    "h_72bd12382fe91f": {
+      "author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

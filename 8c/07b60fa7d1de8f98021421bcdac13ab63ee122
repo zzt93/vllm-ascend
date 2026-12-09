@@ -1,0 +1,19 @@
+tests/ut/attention/test_mla_cache_spec.py
+  s_fb50a05ac94396::t_bee542209c3cd4 12-13,116,125,130-141,143-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8c07b60fa7d1de8f98021421bcdac13ab63ee122",
+  "prompts": {},
+  "sessions": {
+    "s_fb50a05ac94396": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23047-3a5d-7ae0-8093-f61040f267a3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

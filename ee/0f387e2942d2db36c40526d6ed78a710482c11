@@ -1,0 +1,16 @@
+tests/ut/patch/worker/test_patch_uva_prefix.py
+  h_645bbb62f716a9 1-7,9-71,73-74,78-82,91-119,121-134
+vllm_ascend/patch/worker/patch_uva.py
+  h_645bbb62f716a9 84,87,92-97,112,115,120-125,168,182-185,188-192,196-200,203-206,208-211,213-216,219,231-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee0f387e2942d2db36c40526d6ed78a710482c11",
+  "prompts": {},
+  "humans": {
+    "h_645bbb62f716a9": {
+      "author": "zzt <zengzetang.zzt@antgroup.com>"
+    }
+  }
+}

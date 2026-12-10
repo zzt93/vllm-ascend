@@ -1,0 +1,16 @@
+tests/ut/kv_offload/mooncake_v2/test_pull_scheduler.py
+  h_645bbb62f716a9 795-796,803,805
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  h_645bbb62f716a9 686-706
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bf2adf65130ffd6b7bb3ef77ba2b50122d6a62fe",
+  "prompts": {},
+  "humans": {
+    "h_645bbb62f716a9": {
+      "author": "zzt <zengzetang.zzt@antgroup.com>"
+    }
+  }
+}

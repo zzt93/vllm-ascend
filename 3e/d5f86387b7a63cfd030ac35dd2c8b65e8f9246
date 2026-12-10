@@ -1,32 +1,87 @@
-vllm_ascend/attention/dsa_v1.py
-  s_68c2fc49fa3e82::t_df036cab2c495f 2393
-tests/ut/attention/test_dsa_cp.py
-  s_68c2fc49fa3e82::t_01e900ad77126e 3,130-217
-tests/ut/attention/test_dsa_v1.py
-  s_68c2fc49fa3e82::t_01e900ad77126e 2211
-  s_68c2fc49fa3e82::t_df036cab2c495f 2239,2241,2246,2251-2252,2611
-  s_68c2fc49fa3e82::t_c9b4099b3c467c 1057,2126,2154-2157,2180
-release_notes/fragments/21414.yaml
-  s_68c2fc49fa3e82::t_df036cab2c495f 4
-vllm_ascend/attention/context_parallel/dsa_cp.py
-  s_68c2fc49fa3e82::t_df036cab2c495f 586,588-590,595-618,620-626,628,632-662,664-665,667
-  s_68c2fc49fa3e82::t_01e900ad77126e 629-630
 docs/source/user_guide/configuration/additional_config.md
-  s_68c2fc49fa3e82::t_a0b620c3540a68 75
+  h_72bd12382fe91f 75
+release_notes/fragments/21414.yaml
+  h_72bd12382fe91f 4
+tests/ut/attention/test_dsa_cp.py
+  h_72bd12382fe91f 3,130-217
+tests/ut/attention/test_dsa_v1.py
+  h_72bd12382fe91f 1057,2126,2154-2157,2180,2211,2239,2241,2246,2251-2252,2611
+vllm_ascend/attention/context_parallel/dsa_cp.py
+  h_72bd12382fe91f 586,588-590,595-618,620-626,628-630,632-662,664-665,667
+vllm_ascend/attention/dsa_v1.py
+  h_72bd12382fe91f 2393
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "3ed5f86387b7a63cfd030ac35dd2c8b65e8f9246",
   "prompts": {},
-  "sessions": {
-    "s_68c2fc49fa3e82": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1c9b3-5439-7b32-9300-dd41d5535940",
-        "model": "gpt-6-astra"
-      },
-      "human_author": "zzt <zengzetang.zzt@antgroup.com>"
+  "humans": {
+    "h_72bd12382fe91f": {
+      "author": "vllm-ascend-ci <ci@example.com>"
     }
+  },
+  "trace_turns": {
+    "t_01e586cd0e126b": 43,
+    "t_06b7fed72a1b0c": 41,
+    "t_0a3584fa265113": 2,
+    "t_0bd9552c919ef4": 11,
+    "t_0c0e67f28bc8b7": 48,
+    "t_0f98e56cb86128": 41,
+    "t_13b63879508ac4": 41,
+    "t_1426d374f5681a": 2,
+    "t_148eee3432f239": 1,
+    "t_1a501fc7ba5b87": 41,
+    "t_2200ae38e0aa2d": 41,
+    "t_28582b0a26fcc1": 43,
+    "t_2db551916fe53b": 12,
+    "t_3fe46faaff4437": 41,
+    "t_42378d89a857e4": 48,
+    "t_48446c97e0b957": 1,
+    "t_494dd8d02fd12a": 48,
+    "t_4992d6db2f0d41": 1,
+    "t_4c236548b546f2": 1,
+    "t_4f757f310b20ed": 42,
+    "t_532180dcc8fb8d": 41,
+    "t_54999529aed06c": 4,
+    "t_5783c40a2833f9": 1,
+    "t_592536b501e44c": 43,
+    "t_5a408d73767204": 48,
+    "t_6259241d03cc1c": 3,
+    "t_6319e2a0db9825": 7,
+    "t_68ac8a8e65d0e2": 8,
+    "t_68fbba084fcff4": 41,
+    "t_73b4e52a506a8a": 38,
+    "t_80d22cf2b2cc6b": 11,
+    "t_86f977fd24fd9c": 48,
+    "t_89a51ecf3687f3": 43,
+    "t_8c29b7961b7d80": 11,
+    "t_8d747a3147dfda": 41,
+    "t_8e2880c75a2381": 41,
+    "t_92bf7eb1c4e690": 41,
+    "t_937be4ebd86d72": 38,
+    "t_957a960d9537f7": 1,
+    "t_98d4de25719a03": 41,
+    "t_9e11503307b47d": 12,
+    "t_a6e873652dc49a": 13,
+    "t_a7e1261c94b7f1": 1,
+    "t_a856eaed089cd8": 10,
+    "t_a8bff15bc57f3b": 41,
+    "t_a9061fe56dafca": 1,
+    "t_ab0d4201da71fd": 41,
+    "t_ab81280c893093": 48,
+    "t_abb2c3b9809bcc": 11,
+    "t_b193f20810dcfa": 1,
+    "t_b2fa3aed9e63c2": 38,
+    "t_b559f12ae570d8": 48,
+    "t_bb6de1718e9648": 41,
+    "t_be590dda82663a": 5,
+    "t_c86b71672ed443": 41,
+    "t_d5016488605d63": 41,
+    "t_d7b120b9cc2eaf": 41,
+    "t_e3e06ff2554d1e": 34,
+    "t_edf80020008cbd": 43,
+    "t_f619f94754ed32": 2,
+    "t_f6291934d5858a": 11
   }
 }

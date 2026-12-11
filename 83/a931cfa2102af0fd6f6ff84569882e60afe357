@@ -1,0 +1,14 @@
+vllm_ascend/patch/worker/patch_v2/patch_uva.py
+  h_645bbb62f716a9 155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "83a931cfa2102af0fd6f6ff84569882e60afe357",
+  "prompts": {},
+  "humans": {
+    "h_645bbb62f716a9": {
+      "author": "zzt <zengzetang.zzt@antgroup.com>"
+    }
+  }
+}

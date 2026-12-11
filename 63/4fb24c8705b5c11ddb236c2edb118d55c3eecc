@@ -1,0 +1,155 @@
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/op_api/quant_sparse_lightning_indexer_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-26
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_kernel_aicpu/quant_sparse_lightning_indexer_metadata_aicpu.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-344
+vllm_ascend/models/deepseek_v41/indexer.py
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 282-284,288-303,314,320-321
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch22/quant_lightning_indexer_v2_kernel_arch22.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 58-63,75-76,78-79,106-108,139-147,160-162,217-221,365,374-375,380-398,472-473,485-490,527-529,544-548,579-590,593-614,621,634-636,642-650,659-660,716-751,764-771,797-798,924-935,973-1051,1069-1074,1082-1089
+  s_fdb827e8ba2b0e::t_74df020bda87a0 135-136,154,173,177-178,210,241-246,262-263,304-314,370-372,418-419,541-542,623-627,686-687,690,695-703,705-708,811,881-886,895-903
+csrc/attention/quant_lightning_indexer_v2/op_host/quant_lightning_indexer_v2_tiling.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 81-85,146-150,192-196,224,234-238
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 61-62,66,173-174
+csrc/attention/quant_sparse_lightning_indexer_metadata/torch_extension/csrc/quant_sparse_lightning_indexer_metadata.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-60
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch35/quant_lightning_indexer_v2_service_cube_arch35.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 54,59-60,143,168,173,254-259,340-344,446-448,453-467,753,772
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch22/quant_lightning_indexer_v2_service_cube_arch22.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 48-54,114-118,143-155,269-293,302-325,327-335,492-580,609-611,820-826,830
+  s_fdb827e8ba2b0e::t_74df020bda87a0 41-45,59-71,79-86,108-112,120-125,127-131,133-135,178-180,186,192,201,214-218,228-229,231-237,239-248,253,259-260,262-266,295,297-298,338-342,345,350-351,353-363,376,379,392-415,417,419,421-422,424,427-432,436-443,445-447,450,458,470-472,485,596,602,616,628-629,635,664-665,672,701-702,707,715-716,720-728,731,739-740,745-746,756,758-759,763-764,775-776,797-798,804,828,848-849,869
+csrc/attention/quant_lightning_indexer_v2/torch_extension/quant_lightning_indexer.py
+  s_fdb827e8ba2b0e::t_74df020bda87a0 21-35,49-52,57,59-60,90,124,131-134,151,155,161,253,278-281,295,323,350,450,457-460,483,490-493
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 11-12,69,98-102,195,218-222,229,232-233,261-265,303-307,331-335,358-362,396,425,559-644,646-668,727,755-756,786-789,817-825,827-846,848,873
+csrc/attention/quant_lightning_indexer_v2_metadata/op_api/quant_lightning_indexer_v2_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 19-23
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_api/aclnn_quant_sparse_lightning_indexer_metadata.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-144
+csrc/attention/quant_lightning_indexer_v2_metadata/op_kernel_aicpu/quant_lightning_indexer_v2_metadata_aicpu.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 27,176,244,310-315
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 233-234,286-290,337-338
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_quant_sparse_lightning_indexer_metadata.py
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-148
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_quant_lightning_indexer_v2.py
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 316,340,373-374,421-439,449-732
+  s_fdb827e8ba2b0e::t_74df020bda87a0 19-20
+csrc/attention/quant_lightning_indexer_v2_metadata/op_host/quant_lightning_indexer_v2_metadata_check.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 510-569,572-573,576-578,580-585,600-604
+csrc/attention/quant_sparse_lightning_indexer_metadata/CMakeLists.txt
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-17
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch22/quant_lightning_indexer_v2_common_arch22.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 95,159,162,178-183,238-254
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 25-64,112-115,164-165,204-207,209-212
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/op_api/quant_sparse_lightning_indexer_metadata.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-59
+csrc/attention/quant_lightning_indexer_v2_metadata/op_host/op_api/quant_lightning_indexer_v2_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 19-23
+csrc/attention/quant_lightning_indexer_v2_metadata/op_api/aclnn_quant_lightning_indexer_v2_metadata.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 40-42,49-53,65-67,79-82,126-134,137-140
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch35/quant_lightning_indexer_v2_service_vector_arch35.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 308-331,704,712-731
+csrc/attention/quant_lightning_indexer_v2_metadata/op_api/quant_lightning_indexer_v2_metadata.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 55-56
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 31-37,40-42,49-52
+csrc/attention/quant_lightning_indexer_v2/op_kernel/quant_lightning_indexer_v2.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 37,42-44,53-55
+  s_fdb827e8ba2b0e::t_74df020bda87a0 27-29,31-33
+csrc/torch_binding.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 1312,1504,1513-1515,3321
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1436-1474,1503,1512,3292-3301,3319-3320
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/CMakeLists.txt
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-12
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch22/quant_lightning_indexer_v2_vector.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 226-242,250-251,254-255,261-265,292-293
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 169-175,201-207,225,280-291
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_kernel_aicpu/CMakeLists.txt
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-29
+csrc/attention/quant_lightning_indexer_v2_metadata/op_host/op_api/aclnn_quant_lightning_indexer_v2_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 24-28
+csrc/torch_binding_meta.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1118-1137,1972-1973
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_kernel_aicpu/quant_sparse_lightning_indexer_metadata_aicpu.json
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-15
+csrc/attention/quant_lightning_indexer_v2/op_kernel/quant_lightning_indexer_v2_dcp_common.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 1-93
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_api/aclnn_quant_sparse_lightning_indexer_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-37
+csrc/attention/quant_lightning_indexer_v2/op_host/quant_lightning_indexer_v2_tiling.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 299-303,422-425,428,431-444,456-459,570-631,734-742,959-968,1019-1028,1034-1046,1336,1477-1493,1496,1812-1819,2021-2025
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 244-248,510-569,1928-1937,1944-1975
+csrc/attention/quant_lightning_indexer_v2_metadata/op_graph/quant_lightning_indexer_v2_metadata_proto.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 48-54
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 29-34
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_api/quant_sparse_lightning_indexer_metadata.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-59
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch35/quant_lightning_indexer_v2_common_arch35.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 17,84,169-188,212-216
+csrc/attention/quant_lightning_indexer_v2_metadata/op_host/op_api/aclnn_quant_lightning_indexer_v2_metadata.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 39-43,56-59,118-133,136-139
+  s_fdb827e8ba2b0e::t_74df020bda87a0 71-74
+csrc/attention/quant_lightning_indexer_v2/README.md
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 52-53
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/op_api/aclnn_quant_sparse_lightning_indexer_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-38
+csrc/attention/quant_lightning_indexer_v2/quant_lightning_indexer_v2_torch_adpt.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 13-16,26-87,94-95,97-99,112-113,168-172,200,203-208
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 122-123,132-135,180,189-191,212,215,218,221,224-226,229,237-239,248-252,254-255
+csrc/attention/quant_lightning_indexer_v2/op_host/quant_lightning_indexer_v2_infershape.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 34,112-128,144
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/op_api/aclnn_quant_sparse_lightning_indexer_metadata.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-145
+csrc/attention/quant_lightning_indexer_v2_metadata/op_host/op_api/quant_lightning_indexer_v2_metadata.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 55-56
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 31-37,40-42,49-52
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch35/quant_lightning_indexer_v2_kernel_arch35.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 56-57,64-71,126,146,162-164,168-169,189,232-255,269-272,274,278,282,286,290,293-296,344-352,355-356,358,362-375,377,431,433-435,438,440-443,460,462-464,467,469-472,544-548,550,553,558,561,567,569,573,577-578,580-581,585-588,591,598-599,607,609,611,613-614,643-649,667,716
+csrc/attention/quant_sparse_lightning_indexer_metadata/README.md
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-46
+csrc/attention/quant_lightning_indexer_v2/op_host/vllm_ascend_quant_lightning_indexer_v2_def.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 83-97,101-104
+  s_fdb827e8ba2b0e::t_74df020bda87a0 23-27,30,35,99,118-122
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_graph/quant_sparse_lightning_indexer_metadata_proto.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-52
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/quant_sparse_lightning_indexer_metadata_infershape.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-38
+csrc/attention/quant_lightning_indexer_v2/torch_extension/graph_convert_quant_lightning_indexer.py
+  s_fdb827e8ba2b0e::t_74df020bda87a0 69,77-80
+csrc/build_aclnn.sh
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 165
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_kernel_aicpu/quant_sparse_lightning_indexer_metadata_aicpu.cpp
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-1049
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_host/quant_sparse_lightning_indexer_metadata_check.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-538
+csrc/attention/quant_lightning_indexer_v2_metadata/op_api/aclnn_quant_lightning_indexer_v2_metadata.h
+  s_fdb827e8ba2b0e::t_74df020bda87a0 24-28
+csrc/attention/quant_lightning_indexer_v2/op_kernel/arch22/quant_lightning_indexer_v2_service_vector_arch22.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 53-54,56-57,60-61,64-84,98-99,108-110,112-150,163-191,229,334,355-358,372-386,432-433,438,444-445,451-452,485-488,707-719,721-722,724-725,727,1078-1149,1155-1160,1207-1210,1212-1772,1846-1849,1914-1921,1926,1928-1939,2009-2014,2025-2028,2040-2042,2078-2191,2211-2217,2269-2272,2282-2287,2289-2293,2316-2319,2364-2368
+  s_fdb827e8ba2b0e::t_74df020bda87a0 87-88,105,217,329-333,418-419,425,475-483,1162,1167,1791,1798-1799,1801,1823,1825-1834,1839-1845,1851,1941-1949,1953,1957-1961,1963-1964,1967-1972,1980-1989,2054-2055,2063-2064,2329,2334-2344,2347-2352,2359-2362
+csrc/attention/quant_lightning_indexer_v2_metadata/op_kernel_aicpu/quant_lightning_indexer_v2_metadata_aicpu.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 60-63,250,252,370-379,399-411,421-440,540-559,574,596-605
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 38-39,79-107,218-249,251,441-452
+csrc/attention/quant_lightning_indexer_v2/torch_extension/csrc/quant_lightning_indexer.cpp
+  s_fdb827e8ba2b0e::t_74df020bda87a0 17,111-112,166-170,184-186,290-294
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 94-98,121-122,130-132,211-218,220-225,232,241-242,257,260,263,266,269-270,273,298-305,310-320,322-323,325-332
+csrc/attention/quant_sparse_lightning_indexer_metadata/op_api/quant_sparse_lightning_indexer_metadata.h
+  s_fdb827e8ba2b0e::t_20c6b11b60c48e 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "634fb24c8705b5c11ddb236c2edb118d55c3eecc",
+  "prompts": {},
+  "sessions": {
+    "s_fdb827e8ba2b0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25fbe-24a4-7b12-a186-1eb2b82b6ba6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20c6b11b60c48e": 9,
+    "t_74df020bda87a0": 9
+  }
+}

@@ -1,15 +1,15 @@
+vllm_ascend/attention/context_parallel/dsa_cp.py
+  h_72bd12382fe91f 586,588-590,595-615,620-623,632-659
+  s_22f7f56d41843d::t_47a926e821ec9a 616-618,624-626,628-630,660-662,664-665,667
+vllm_ascend/attention/dsa_v1.py
+  h_72bd12382fe91f 2393
 release_notes/fragments/21414.yaml
   h_72bd12382fe91f 4
-tests/ut/attention/test_dsa_cp.py
-  h_72bd12382fe91f 3,130-217
-vllm_ascend/attention/context_parallel/dsa_cp.py
-  s_22f7f56d41843d::t_47a926e821ec9a 617-618,625-626,629-630,661-662,664-665,667
-  h_72bd12382fe91f 586,588-590,595-616,620-624,628,632-660
 tests/ut/attention/test_dsa_v1.py
   h_72bd12382fe91f 2154,2241,2246
   h_72bd12382fe91f 1057,2126,2155-2157,2180,2211,2239,2251-2252,2611
-vllm_ascend/attention/dsa_v1.py
-  h_72bd12382fe91f 2393
+tests/ut/attention/test_dsa_cp.py
+  h_72bd12382fe91f 3,130-217
 docs/source/user_guide/configuration/additional_config.md
   h_72bd12382fe91f 75
 ---
@@ -35,45 +35,5 @@ docs/source/user_guide/configuration/additional_config.md
       },
       "human_author": "zzt <zengzetang.zzt@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_03ce5b0721b8b5": 16,
-    "t_073efc32124934": 19,
-    "t_0febc514fea8db": 19,
-    "t_1ba5d958c059a2": 19,
-    "t_1ea96b822adf0c": 14,
-    "t_1f0309e3783a8b": 19,
-    "t_1f74fd2c0c46f3": 19,
-    "t_2e587ce79eb172": 5,
-    "t_2ebc8f8a4ac989": 6,
-    "t_386864029448a0": 19,
-    "t_39a7a1b8de2182": 19,
-    "t_3b170d763ebcf1": 19,
-    "t_3ced780b9f6573": 19,
-    "t_40647d28ce8a02": 16,
-    "t_42b8e2d8793e59": 19,
-    "t_4513bd1fa1d634": 19,
-    "t_461f4c12da7770": 5,
-    "t_48a0acbab2f805": 16,
-    "t_4a1935a2f7df53": 18,
-    "t_4b7452ab9d668d": 19,
-    "t_6e41c60860c0f8": 14,
-    "t_91d166e3a80321": 16,
-    "t_943b23255a6a1d": 6,
-    "t_94745ab2ea9ffd": 16,
-    "t_a0210526c7d7e0": 5,
-    "t_adeaab742b012c": 18,
-    "t_ae2894ada70205": 16,
-    "t_b0c09e7e5f9d3d": 19,
-    "t_b9264021594aad": 19,
-    "t_c146fb07c8efd9": 15,
-    "t_cd386422959373": 19,
-    "t_d45acb03d0cda9": 19,
-    "t_d75e694638d5a8": 19,
-    "t_e523f1f67bc8db": 19,
-    "t_e82eab02ecb5c4": 19,
-    "t_eda7c13f10c80f": 18,
-    "t_eec508fd762242": 19,
-    "t_fa670a9f86bcbd": 16
   }
 }

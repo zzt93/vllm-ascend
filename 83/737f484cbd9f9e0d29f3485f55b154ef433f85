@@ -1,0 +1,19 @@
+release_notes/fragments/25935.yaml
+  s_d97d510aff2350::t_724f825e5d5588 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "83737f484cbd9f9e0d29f3485f55b154ef433f85",
+  "prompts": {},
+  "sessions": {
+    "s_d97d510aff2350": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27245-1fa3-7fa1-81c5-171d83f10a87",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

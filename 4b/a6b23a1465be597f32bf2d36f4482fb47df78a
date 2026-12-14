@@ -1,0 +1,25 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_packed_cache_slot_mapping.py
+  s_d97d510aff2350::t_be458d6d895911 35,37-39,72-74,76,99,102-104,124-130
+vllm_ascend/attention/dsa_v41.py
+  s_d97d510aff2350::t_5a2155c1f0192e 60,1334-1341,1356-1387
+vllm_ascend/ops/triton/docs/dsv41_cache.md
+  s_d97d510aff2350::t_ee9aeec40309fe 107-112
+vllm_ascend/ops/triton/packed_cache_slot_mapping.py
+  s_d97d510aff2350::t_7fbc9c1f80572a 146,174,192,205,231,307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4ba6b23a1465be597f32bf2d36f4482fb47df78a",
+  "prompts": {},
+  "sessions": {
+    "s_d97d510aff2350": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27245-1fa3-7fa1-81c5-171d83f10a87",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

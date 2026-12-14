@@ -4,7 +4,7 @@ release_notes/fragments/21414.yaml
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "d7efc127a34d3f4270ddbe07c4b0570483762363",
   "prompts": {},
   "humans": {

@@ -1,0 +1,27 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_packed_cache_slot_mapping.py
+  s_d97d510aff2350::t_75b7c115f47f7b 16-18,275-307
+vllm_ascend/attention/dsa_v41.py
+  s_d97d510aff2350::t_1d7c2e3a87ba44 53,60,1047-1049,1352,1367-1381
+vllm_ascend/device/hardware_profile.py
+  s_d97d510aff2350::t_2a811ca6e46c40 108-109,434
+vllm_ascend/ops/triton/docs/dsv41_cache.md
+  s_d97d510aff2350::t_b7af46ca53e0ec 30,92-106
+vllm_ascend/ops/triton/packed_cache_slot_mapping.py
+  s_d97d510aff2350::t_3c344f0b9977b8 42-43,49-58,62-71,83,92,98-99,101,103-106,111,120,124-125,172-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4fb1285e5f4d6346e0342c03caccaea9f453b3a9",
+  "prompts": {},
+  "sessions": {
+    "s_d97d510aff2350": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27245-1fa3-7fa1-81c5-171d83f10a87",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}

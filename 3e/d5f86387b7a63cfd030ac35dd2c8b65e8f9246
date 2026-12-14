@@ -1,15 +1,15 @@
-vllm_ascend/attention/context_parallel/dsa_cp.py
-  h_72bd12382fe91f 586,588-590,595-615,620-623,632-659
-  s_22f7f56d41843d::t_47a926e821ec9a 616-618,624-626,628-630,660-662,664-665,667
-vllm_ascend/attention/dsa_v1.py
-  h_72bd12382fe91f 2393
 release_notes/fragments/21414.yaml
   h_72bd12382fe91f 4
+tests/ut/attention/test_dsa_cp.py
+  h_72bd12382fe91f 3,130-217
+vllm_ascend/attention/context_parallel/dsa_cp.py
+  h_72bd12382fe91f 586,588-590,595-614,620-622,632-658
+  s_22f7f56d41843d::t_47a926e821ec9a 615-618,623-626,628-630,659-662,664-665,667
+vllm_ascend/attention/dsa_v1.py
+  h_72bd12382fe91f 2393
 tests/ut/attention/test_dsa_v1.py
   h_72bd12382fe91f 2154,2241,2246
   h_72bd12382fe91f 1057,2126,2155-2157,2180,2211,2239,2251-2252,2611
-tests/ut/attention/test_dsa_cp.py
-  h_72bd12382fe91f 3,130-217
 docs/source/user_guide/configuration/additional_config.md
   h_72bd12382fe91f 75
 ---

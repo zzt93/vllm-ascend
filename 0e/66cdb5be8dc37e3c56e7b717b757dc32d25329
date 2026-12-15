@@ -1,0 +1,14 @@
+tests/ut/device/test_hardware_profile.py
+  h_72bd12382fe91f 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0e66cdb5be8dc37e3c56e7b717b757dc32d25329",
+  "prompts": {},
+  "humans": {
+    "h_72bd12382fe91f": {
+      "author": "vllm-ascend-ci <ci@example.com>"
+    }
+  }
+}
